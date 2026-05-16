@@ -1,0 +1,238 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #FFF9F6;
+    padding: 60px 0;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.text-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 16px;
+    margin-bottom: 80px;
+}
+
+.text-section-two {
+    margin-top: 100px; 
+}
+
+.btn {
+    background: #FFF;
+    border: 2px solid #262626;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #262626;
+    cursor: pointer;
+}
+
+.text-section h1 {
+    font-size: 38px;
+    color: #262626;
+    font-weight: 700;
+}
+
+.text-section p {
+    font-size: 16px;
+    color: #4C4C4C;
+    max-width: 800px;
+    line-height: 1.6;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px 30px;
+}
+
+.card {
+    background: #FFF;
+    border: 2px solid #262626;
+    border-radius: 12px;
+    padding: 50px 35px 35px 35px;
+    box-shadow: 6px 6px 0px 0px #262626;
+    position: relative;
+}
+
+.card h2 {
+    font-size: 20px;
+    color: #262626;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.card p {
+    font-size: 15px;
+    color: #595959;
+    line-height: 1.6;
+}
+
+.img-box {
+    width: 60px;
+    height: 60px;
+    background: #FFDECC;
+    border: 2px solid #262626;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: -30px;
+    left: 35px;
+}
+
+.img-box img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+.img-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px 30px; 
+}
+
+.img-card-item {
+    background: #FFF;
+    border: 2px solid #262626;
+    border-radius: 12px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 6px 6px 0px 0px #262626;
+}
+
+.card-img {
+    width: 100%; 
+    max-height: 240px;
+    border-radius: 10px;
+    border: 2px solid #262626;
+    object-fit: cover;
+}
+
+.text-h1 {
+    font-weight: 700;
+    font-size: 24px;
+    color: #262626;
+    text-align: center;
+}
+
+
+.text-p {
+    font-weight: 500;
+    font-size: 16px;
+    color: #595959;
+    line-height: 1.5;
+    text-align: center;
+}
+.filter-menu{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px 0;
+}
+.filter-btn{
+    background-color: #FFEFE5;
+    border: 2px solid #262626;
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #262626;
+    cursor: pointer;
+}
+.img-border {
+    background: #FFF;
+    border: 2px solid #262626;
+    border-radius: 12px;
+    padding: 160px 40px 40px 40px; 
+    box-shadow: 6px 6px 0px 0px #262626;
+    position: relative;
+    margin-top: 150px; 
+    width: 100%;
+}
+
+.images {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 20px;
+    width: calc(100% - 80px);
+    position: absolute;
+    top: -100px; 
+    left: 40px;
+}
+
+.class{
+    width: 100%;
+    height: 240px; 
+    border: 2px solid #262626;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+
+.img-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.img-border-h1 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #262626;
+}
+
+
+.arrows {
+    display: flex;
+    gap: 12px;
+}
+
+.sol{
+    border: 2px solid #262626;
+    border-radius: 8px;
+    padding: 10px;
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+    background-color: #FFF;
+    cursor: pointer;
+}
+.sag{
+        border: 2px solid #262626;
+    border-radius: 8px;
+    padding: 10px;
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+    background-color: #FFF;
+    cursor: pointer;
+}
+
+.img-p {
+    font-size: 16px;
+    color: #4C4C4C;
+    line-height: 1.6;
+    text-align: left;
+}
